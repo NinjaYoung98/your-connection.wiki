@@ -6,7 +6,7 @@
 
 📃 **[서비스 자체 에러 모니터링 시스템 구축](https://velog.io/@whcksdud8/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%9E%90%EC%B2%B4-%EC%97%90%EB%9F%AC-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%EC%B6%95)**</br>
 
-📃 **[User 변경 사항 관리 및 추적하기](https://velog.io/@whcksdud8/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%9E%90%EC%B2%B4-%EC%97%90%EB%9F%AC-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%EC%B6%95)**</br>
+📃 **[User 변경 사항 관리 및 추적하기](https://velog.io/@whcksdud8/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-User-%EB%B3%80%EA%B2%BD-%EC%82%AC%ED%95%AD-%EA%B4%80%EB%A6%AC-%EB%B0%8F-%EC%B6%94%EC%A0%81%ED%95%98%EA%B8%B0)**</br>
 
 📃 **[어드민 서비스 구현하기 1탄 어드민 생성 및 권한 부여](https://velog.io/@whcksdud8/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%96%B4%EB%93%9C%EB%AF%BC-%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0-1%ED%83%84-%EC%96%B4%EB%93%9C%EB%AF%BC-%EC%83%9D%EC%84%B1-%EB%B0%8F-%EA%B6%8C%ED%95%9C-%EB%B6%80%EC%97%AC)**</br>
 

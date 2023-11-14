@@ -2,7 +2,6 @@
 
 
 - **[Project Posting 바로가기](https://github.com/NinjaYoung98/your-connection/wiki/Projecting-Posting)** <br>
-<br>
 
 
 ## 📌프로젝트 기능 명세

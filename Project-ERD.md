@@ -1,0 +1,1 @@
+<img width="805" alt="스크린샷 2023-11-14 145601" src="https://github.com/NinjaYoung98/your-connection/assets/124491136/bc08445a-c027-48e5-8a05-3dcd7b4e6520">
